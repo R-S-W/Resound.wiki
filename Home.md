@@ -1,4 +1,4 @@
-Welcome to the Resound wiki!
+# Welcome to the Resound wiki!
 
 
 # Database Schema
