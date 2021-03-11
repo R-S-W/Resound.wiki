@@ -16,8 +16,7 @@
 * * ProfilePage  (Also renders Tracks in the page)
 
 * /user-${id}/albums
-* *ProfilePage  (Also renders Album in the page)
-* *AlbumIndex
+* * ProfilePage  (Also renders Album in the page)
 
 * /:username/:song/
 * * SongPage
