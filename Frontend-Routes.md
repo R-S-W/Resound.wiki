@@ -21,6 +21,8 @@
 * /:username/:song/
 * * SongPage
 
+* /new
+* * SongForm
 
 ### SESSION
 
