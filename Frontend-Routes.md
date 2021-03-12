@@ -24,6 +24,7 @@
 * /new
   * SongForm
 
-### SESSION
+* /sets/:name
+* * AlbumPage
 
-###
+
