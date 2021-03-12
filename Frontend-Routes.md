@@ -4,25 +4,25 @@
 * /
   * SplashPage
 * /login
-* * SessionForm
+  * SessionForm
 * /signup
-* * SessionForm
+  * SessionForm
 
 * /user-${id}
-* * ProfilePage
-* * * ProfilePage will have Your picture and Username in a header and lists of songs/albums in the main body.  On the side will be more information.
+  * ProfilePage
+    * ProfilePage will have Your picture and Username in a header and lists of songs/albums in the main body.  On the side will be more information.
 
 * /user-${:id}/tracks
-* * ProfilePage  (Also renders Tracks in the page)
+  * ProfilePage  (Also renders Tracks in the page)
 
 * /user-${id}/albums
-* * ProfilePage  (Also renders Album in the page)
+  * ProfilePage  (Also renders Album in the page)
 
 * /:username/:song/
-* * SongPage
+  * SongPage
 
 * /new
-* * SongForm
+  * SongForm
 
 ### SESSION
 
