@@ -2,7 +2,7 @@
 
 
 * /
-* * SplashPage
+  * SplashPage
 * /login
 * * SessionForm
 * /signup
