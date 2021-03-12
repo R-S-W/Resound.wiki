@@ -22,7 +22,7 @@
   * SongPage
 
 * /new
-  * SongForm
+  * SongForm   (also used for editing
 
 * /sets/:name
 * * AlbumPage
