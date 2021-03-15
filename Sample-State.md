@@ -8,6 +8,7 @@
                 id:1,
                 username:'RayWu1',
                 email: 'hello@gmail.com',
+                song_ids: [1]
             }
         },
         songs:{
