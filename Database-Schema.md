@@ -13,7 +13,7 @@
 * index on ```username, unique: true```
 * index on ```email, unique:true```
 * index on ```session_token, unique:true```
-* user has many songs, and albums
+* user has many ```songs```, and ```albums```
 
 
 ## Songs
@@ -30,6 +30,7 @@
 * index on ```name```
 * belongs to ```artist_id```, referencing ```user```
 * belongs to ```album```
+* has many ```comments```
 
 ## Comments
 | Column Name | Datatype | Details               |
