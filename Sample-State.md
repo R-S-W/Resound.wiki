@@ -20,6 +20,7 @@
                 album_id: 'The 2nd Album',
                 artist_id:1,
                 genre: future-retro
+                comment_ids: [2,3]
             }
         },
         comments:{
@@ -40,6 +41,7 @@
 	    1:{
 		id:1,
 		name: 'The 2nd Album'
+                song_ids: [1]
 	    }
 	},
     },
