@@ -12,7 +12,7 @@ Resound is a Soundcloud clone that allows users to share and listen to songs.
 ## 5. Comments  (3/21/21) 1 day
 *  Ability to make comments on songs and manipulate with CRUD actions
 
-## 6. User Page (3/22/21) 1.5 days
+## 6. User Page (3/22/21) 1 day
 *  Have User pages with their published songs and albums
 
 ## 7. Production readme.mb (3/24/21) .5 days
