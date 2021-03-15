@@ -6,6 +6,7 @@
 ### Users
 * ```GET /api/users```  -  Gets all of the users in the db---
 * ```POST /api/users ``` - Sign Up
+*```GET /api/users/:id``` - Get a user page
 ### Session
 * ```POST /api/session``` - Login
 * ```DELETE /api/session  ``` - Logout
