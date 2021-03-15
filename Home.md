@@ -1,6 +1,7 @@
 # Welcome to the Resound wiki!
 
-links
+* [MVP List](https://github.com/R-S-W/Resound/wiki/MVP-List)
+* 
 
 
 
