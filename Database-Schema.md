@@ -10,6 +10,10 @@
 | session_token   | String    | not null, indexed, unique |
 | created_at      | Timestamp | not null                  |
 | updated_at      | Timestamp | not null                  |
+* index on ```username, unique: true```
+* index on ```email, unique:true```
+* index on ```session_token, unique:true```
+* user has many songs, and albums
 
 
 ## Songs
@@ -23,6 +27,9 @@
 | artist_id   | Integer   | not null, foreign key     |
 | created_at  | Timestamp | not null                  |
 | updated_at  | Timestamp | not null                  |
+* index on ```name```
+* belongs to ```artist_id```, referencing ```user```
+* belongs to ```album```
 
 ## Comments
 | Column Name | Datatype | Details               |
@@ -41,35 +48,4 @@
 | name        | String   | not null              |
 
 
-## Genres
-| Column Name | Datatype | Details               |
-|-------------|----------|-----------------------|
-| id          | Integer  | not null, primary key |
-| name        | String   | not null              |
-
-
-## Likes
-| Column Name | Datatype | Details               |
-|-------------|----------|-----------------------|
-| id          | Integer  | not null, primary key |
-| author_id   | Integer  | not null, foreign_key |
-| song_id     | Integer  | not null, foreign_key |
-| created_at  | Timestamp | not null             |
-| updated_at  | Timestamp | not null             |
-
-
-
-## Likes-Album Ids
-| Column Name | Datatype | Details               |
-|-------------|----------|-----------------------|
-| id          | Integer  | not null, primary key |
-| song_id     | Integer  | not null, foreign_key |
-| album_id    | Integer  | not null, foreign_key |
-
-## Genres-Album Ids
-| Column Name | Datatype | Details               |
-|-------------|----------|-----------------------|
-| id          | Integer  | not null, primary key |
-| song_id     | Integer  | not null, foreign_key |
-| genre_id    | Integer  | not null, foreign_key |
 
