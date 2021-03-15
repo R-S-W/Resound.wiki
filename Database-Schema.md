@@ -39,7 +39,8 @@
 | content     | String   | not null              |
 | user_id     | Integer  | not null, foreign_key |
 | song_id     | Integer  | not null, foreign_key |
-
+* belongs to song
+* belongs to user
 
 
 ## Albums
@@ -47,6 +48,7 @@
 |-------------|----------|-----------------------|
 | id          | Integer  | not null, primary key |
 | name        | String   | not null              |
-
+* has many songs
+* index for album name 
 
 
