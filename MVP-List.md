@@ -2,7 +2,7 @@ Resound is a Soundcloud clone that allows users to share and listen to songs.
 ## 1. Hosting on Heroku  (3/15/21) 1 day
 ## 2. User Authentication (3/16/21)  2 days
  * Ability to login, signup, and logout to the website and join as a guest for a demonstration login.
- * Features like posting songs and likes are for registered users only.
+ * Features like posting songs and comments are for registered users only.
 ## 3.  Song CRUD  (3/18/21) 1 day
  * Store songs in the db and manage them with CRUD actions 
  * Have a create new song form
